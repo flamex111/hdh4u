@@ -18,7 +18,7 @@ jobs:
           java-version: '17'
       - name: Unzip project
         run: |
-          unzip -o hdh4u-android.zip
+          unzip -o hdh4u-native.zip
           ls -la
       - name: Build debug APK
         run: |
